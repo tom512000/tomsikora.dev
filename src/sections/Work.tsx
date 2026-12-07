@@ -1,6 +1,7 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
 import { transitions } from '@/lib/motion'
+import { projectAnchorId, projectFromHash } from '@/lib/project-anchor'
 import type { ProjectCategory } from '@/lib/types'
 import { PROJECT_CATEGORIES, countProjectsByCategory, projects } from '@/data/projects'
 import { useI18n } from '@/i18n/useI18n'
@@ -22,6 +23,33 @@ const FILTER_KEYS = {
 
 const PANEL_ID = 'projects-panel'
 
+/** Projet à amener à l'écran ; `request` distingue deux demandes identiques. */
+interface ScrollTarget {
+  id: string
+  request: number
+}
+
+/** Projet visé par l'URL au chargement : l'index le déplie d'emblée. */
+function initialTarget(): ScrollTarget | null {
+  const project = projectFromHash(window.location.hash)
+  return project === undefined ? null : { id: project.id, request: 0 }
+}
+
+/**
+ * Position du projet dans le document, hors transformations : les
+ * animations de layout de Motion déplacent l'élément par `transform`
+ * pendant la transition, `getBoundingClientRect` donnerait une cible
+ * intermédiaire. `offsetTop` ne lit que la position finale.
+ */
+function documentTop(element: HTMLElement): number {
+  let top = 0
+  for (let node: HTMLElement | null = element; node !== null; ) {
+    top += node.offsetTop
+    node = node.offsetParent instanceof HTMLElement ? node.offsetParent : null
+  }
+  return top
+}
+
 /**
  * Section projets.
  *
@@ -33,7 +61,51 @@ const PANEL_ID = 'projects-panel'
 export function Work() {
   const { t } = useI18n()
   const [filter, setFilter] = useState<Filter>('all')
-  const [openProjectId, setOpenProjectId] = useState<string | null>(null)
+  const [scrollTarget, setScrollTarget] = useState<ScrollTarget | null>(initialTarget)
+  const [openProjectId, setOpenProjectId] = useState<string | null>(() => {
+    const project = projectFromHash(window.location.hash)
+    return project !== undefined && project.featured !== true ? project.id : null
+  })
+
+  // Un lien `#projet-<id>` (projets liés du parcours, URL partagée) rend le
+  // projet visible : filtre élargi s'il l'excluait, ligne d'index dépliée.
+  useEffect(() => {
+    const onHashChange = () => {
+      const project = projectFromHash(window.location.hash)
+      if (project === undefined) return
+
+      setFilter((current) =>
+        current === 'all' || current === project.category ? current : 'all',
+      )
+      if (project.featured !== true) setOpenProjectId(project.id)
+      setScrollTarget((current) => ({ id: project.id, request: (current?.request ?? 0) + 1 }))
+    }
+
+    window.addEventListener('hashchange', onHashChange)
+    return () => {
+      window.removeEventListener('hashchange', onHashChange)
+    }
+  }, [])
+
+  // Le défilement attend le rendu : la cible n'existe dans le DOM qu'une
+  // fois le filtre appliqué. `scrollTo` sans `behavior` suit le
+  // `scroll-behavior` du document, donc `prefers-reduced-motion`.
+  useEffect(() => {
+    if (scrollTarget === null) return
+
+    const frame = requestAnimationFrame(() => {
+      const element = document.getElementById(projectAnchorId(scrollTarget.id))
+      if (element === null) return
+
+      const offset = Number.parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop)
+      window.scrollTo({ top: documentTop(element) - (Number.isNaN(offset) ? 0 : offset) })
+      element.focus({ preventScroll: true })
+    })
+
+    return () => {
+      cancelAnimationFrame(frame)
+    }
+  }, [scrollTarget])
 
   const visible = useMemo(
     () => (filter === 'all' ? projects : projects.filter((project) => project.category === filter)),

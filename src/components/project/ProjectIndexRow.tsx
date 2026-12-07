@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from 'motion/react'
 import { Plus } from 'lucide-react'
 import { cn } from '@/lib/cn'
 import { EASE_OUT, transitions } from '@/lib/motion'
+import { projectAnchorId } from '@/lib/project-anchor'
 import type { Project } from '@/lib/types'
 import { projectName } from '@/data/projects'
 import { useI18n } from '@/i18n/useI18n'
@@ -38,7 +39,13 @@ export function ProjectIndexRow({ project, index, isOpen, onToggle }: ProjectInd
   const name = projectName(project, locale)
 
   return (
-    <motion.li layout="position" transition={transitions.layout} className="border-line border-b">
+    <motion.li
+      id={projectAnchorId(project.id)}
+      tabIndex={-1}
+      layout="position"
+      transition={transitions.layout}
+      className="border-line border-b focus:outline-none"
+    >
       <h3>
         <button
           type="button"

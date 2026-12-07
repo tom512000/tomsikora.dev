@@ -1,6 +1,7 @@
 import { motion } from 'motion/react'
 import { cn } from '@/lib/cn'
 import { transitions } from '@/lib/motion'
+import { projectAnchorId } from '@/lib/project-anchor'
 import type { Project } from '@/lib/types'
 import { projectName } from '@/data/projects'
 import { useI18n } from '@/i18n/useI18n'
@@ -23,9 +24,11 @@ export function ProjectShowcase({ project, index }: { project: Project; index: n
 
   return (
     <motion.article
+      id={projectAnchorId(project.id)}
+      tabIndex={-1}
       layout="position"
       transition={transitions.layout}
-      className="border-line bg-surface grid overflow-hidden rounded-lg border md:grid-cols-2"
+      className="border-line bg-surface grid overflow-hidden rounded-lg border focus:outline-none md:grid-cols-2"
     >
       <div
         className={cn(

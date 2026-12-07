@@ -1,5 +1,6 @@
 import { ArrowUpRight } from 'lucide-react'
 import { cn } from '@/lib/cn'
+import { projectAnchorId, revealProject } from '@/lib/project-anchor'
 import type { Education, Experience } from '@/lib/types'
 import { education, experiences } from '@/data/experience'
 import { projectName, projects } from '@/data/projects'
@@ -150,8 +151,20 @@ function ExperienceEntry({ experience, isLast }: { experience: Experience; isLas
             <span className="label-mono text-ink-3">{t('path.relatedProjects')}</span>
             <ul className="flex flex-wrap gap-x-2 gap-y-1">
               {related.map((project) => (
-                <li key={project.id} className="text-ink-2 text-[0.8125rem]">
-                  {projectName(project, locale)}
+                <li key={project.id} className="text-[0.8125rem]">
+                  <a
+                    href={`#${projectAnchorId(project.id)}`}
+                    onClick={(event) => {
+                      // Un clic modifié (nouvel onglet, nouvelle fenêtre)
+                      // garde le comportement natif du lien.
+                      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
+                      event.preventDefault()
+                      revealProject(project.id)
+                    }}
+                    className="text-ink-2 hover:text-accent decoration-line-strong hover:decoration-accent-line underline underline-offset-4 transition-colors duration-150"
+                  >
+                    {projectName(project, locale)}
+                  </a>
                 </li>
               ))}
             </ul>
