@@ -22,7 +22,7 @@ const OUT = join(ROOT, 'public')
 /** Largeurs réellement consommées par les composants, rien de plus. */
 const RECIPES = [
   // Portrait du hero : deux paliers pour le srcset. 1086 est la largeur
-  // native de la source — au-delà on n'agrandirait pas, et le descripteur `w`
+  // native de la source – au-delà on n'agrandirait pas, et le descripteur `w`
   // annoncerait une résolution qui n'existe pas.
   { from: 'img/photo.png', to: 'img/photo-1086.webp', width: 1086, quality: 82 },
   { from: 'img/photo.png', to: 'img/photo-640.webp', width: 640, quality: 84 },

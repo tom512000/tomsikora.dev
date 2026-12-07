@@ -9,7 +9,7 @@ import type { Locale, Project, ProjectCategory } from '@/lib/types'
  * alimentent l'index dense. Le critère est la substance du projet et la
  * présence d'une capture réelle.
  *
- * `image` désigne le nom de base dans /img/projects — les variantes -640 et
+ * `image` désigne le nom de base dans /img/projects – les variantes -640 et
  * -1280 en WebP sont générées à la construction des assets.
  */
 export const projects: readonly Project[] = [
@@ -94,8 +94,8 @@ export const projects: readonly Project[] = [
     featured: true,
     image: 'omnitill',
     description: {
-      fr: "Caisse enregistreuse web pour commerçants : encaissement tactile avec impression du ticket, catalogue et stocks, fidélité client et statistiques de ventes en temps réel. Des modules s'activent à la demande — plan de salle, statistiques détaillées, prévision de production.",
-      en: 'A web cash register for retailers: touch checkout with receipt printing, product catalogue and stock, customer loyalty and real-time sales figures. Modules switch on as needed — floor plan, detailed statistics, production forecasting.',
+      fr: "Caisse enregistreuse web pour commerçants : encaissement tactile avec impression du ticket, catalogue et stocks, fidélité client et statistiques de ventes en temps réel. Des modules s'activent à la demande – plan de salle, statistiques détaillées, prévision de production.",
+      en: 'A web cash register for retailers: touch checkout with receipt printing, product catalogue and stock, customer loyalty and real-time sales figures. Modules switch on as needed – floor plan, detailed statistics, production forecasting.',
     },
     stack: [
       'React',
@@ -121,8 +121,8 @@ export const projects: readonly Project[] = [
     featured: true,
     image: 'mova',
     description: {
-      fr: "Mova transforme un export Letterboxd — des CSV réduits à des slugs, des notes et des dates — en une bibliothèque complète : affiches, casting, durées, genres, statistiques et huit jeux bâtis sur les films réellement vus. Ce qui manque à l'export est reconstitué depuis TMDB en arrière-plan.",
-      en: 'Mova turns a Letterboxd export — CSV files holding nothing but slugs, ratings and dates — into a complete library: posters, cast, runtimes, genres, statistics and eight games built on the films actually watched. What the export leaves out is rebuilt from TMDB in the background.',
+      fr: "Mova transforme un export Letterboxd – des CSV réduits à des slugs, des notes et des dates – en une bibliothèque complète : affiches, casting, durées, genres, statistiques et huit jeux bâtis sur les films réellement vus. Ce qui manque à l'export est reconstitué depuis TMDB en arrière-plan.",
+      en: 'Mova turns a Letterboxd export – CSV files holding nothing but slugs, ratings and dates – into a complete library: posters, cast, runtimes, genres, statistics and eight games built on the films actually watched. What the export leaves out is rebuilt from TMDB in the background.',
     },
     stack: [
       'React',
@@ -283,8 +283,8 @@ export const projects: readonly Project[] = [
     name: 'ar-project-react',
     category: 'personal',
     description: {
-      fr: "Application web de réalité augmentée : des modèles 3D au format glTF se posent dans la vue caméra d'un mobile via WebXR, avec zoom, rotation et déplacement au doigt. Un mode scanner lit les QR codes — une URL s'ouvre dans une vue embarquée, un texte s'affiche tel quel.",
-      en: 'An augmented reality web application: glTF 3D models are placed into a phone camera view through WebXR, with pinch zoom, rotation and dragging. A scanner mode reads QR codes — a URL opens in an embedded view, plain text is shown as it is.',
+      fr: "Application web de réalité augmentée : des modèles 3D au format glTF se posent dans la vue caméra d'un mobile via WebXR, avec zoom, rotation et déplacement au doigt. Un mode scanner lit les QR codes – une URL s'ouvre dans une vue embarquée, un texte s'affiche tel quel.",
+      en: 'An augmented reality web application: glTF 3D models are placed into a phone camera view through WebXR, with pinch zoom, rotation and dragging. A scanner mode reads QR codes – a URL opens in an embedded view, plain text is shown as it is.',
     },
     stack: ['React', 'TypeScript', 'Three.js', 'Tailwind CSS', 'Ant Design', 'Vite', 'Git'],
     links: [{ kind: 'repository', href: 'https://github.com/tom512000/ar-project-react' }],
@@ -307,8 +307,8 @@ export const projects: readonly Project[] = [
     image: '24h-info-2025',
     context: { fr: '24h Info 2025 · IUT Lyon 1', en: '24h Info 2025 · IUT Lyon 1' },
     description: {
-      fr: "Front-end réalisé pendant les 24h Info 2025 : un site consacré à la fête des lumières de Lyon, en React et TypeScript, avec routage entre l'accueil, l'histoire et les événements, fond animé en WebGL et défilement fluide. Écrit sous contrainte de temps, il reste à l'état de prototype — certaines pages portent encore leur texte de remplissage.",
-      en: "The front end written during the 24h Info 2025 contest: a site devoted to Lyon's festival of lights, in React and TypeScript, with routing between the home, history and events pages, an animated WebGL background and smooth scrolling. Written against the clock, it is still a prototype — some pages carry their placeholder text.",
+      fr: "Front-end réalisé pendant les 24h Info 2025 : un site consacré à la fête des lumières de Lyon, en React et TypeScript, avec routage entre l'accueil, l'histoire et les événements, fond animé en WebGL et défilement fluide. Écrit sous contrainte de temps, il reste à l'état de prototype – certaines pages portent encore leur texte de remplissage.",
+      en: "The front end written during the 24h Info 2025 contest: a site devoted to Lyon's festival of lights, in React and TypeScript, with routing between the home, history and events pages, an animated WebGL background and smooth scrolling. Written against the clock, it is still a prototype – some pages carry their placeholder text.",
     },
     stack: ['React', 'TypeScript', 'Tailwind CSS', 'Vite', 'Three.js', 'Git'],
     links: [{ kind: 'repository', href: 'https://github.com/tom512000/24h-info-web-front' }],
@@ -351,8 +351,8 @@ export const projects: readonly Project[] = [
     name: 'symfony-for-sale',
     category: 'school',
     description: {
-      fr: "Site d'annonces classées : dépôt, modification et suppression d'annonces, parcours par catégories, recherche et pagination. Application Symfony avec Doctrine et Twig sur PostgreSQL, jeux de données générés par fixtures, et une chaîne qualité complète — analyse statique, normes de codage et tests d'acceptation. Projet mené à deux.",
-      en: 'A classified ads site: posting, editing and deleting ads, browsing by category, search and pagination. A Symfony application with Doctrine and Twig on PostgreSQL, seeded through fixtures, and a full quality chain — static analysis, coding standards and acceptance tests. Built by a pair.',
+      fr: "Site d'annonces classées : dépôt, modification et suppression d'annonces, parcours par catégories, recherche et pagination. Application Symfony avec Doctrine et Twig sur PostgreSQL, jeux de données générés par fixtures, et une chaîne qualité complète – analyse statique, normes de codage et tests d'acceptation. Projet mené à deux.",
+      en: 'A classified ads site: posting, editing and deleting ads, browsing by category, search and pagination. A Symfony application with Doctrine and Twig on PostgreSQL, seeded through fixtures, and a full quality chain – static analysis, coding standards and acceptance tests. Built by a pair.',
     },
     stack: ['Symfony', 'PHP', 'Twig', 'Doctrine', 'Bootstrap', 'PostgreSQL', 'Docker', 'Git'],
     links: [{ kind: 'repository', href: 'https://github.com/tom512000/symfony-for-sale' }],
@@ -665,8 +665,8 @@ export const projects: readonly Project[] = [
     category: 'school',
     image: 'chat-server-client',
     description: {
-      fr: "Client de messagerie instantanée construit en deux parties : la première regroupe le moteur de l'application, la seconde l'interface graphique — liste des utilisateurs connectés, boîte de dialogue privée entre utilisateurs.",
-      en: 'An instant messaging client built in two parts: the first holds the application engine, the second the graphical interface — list of connected users and private chat between users.',
+      fr: "Client de messagerie instantanée construit en deux parties : la première regroupe le moteur de l'application, la seconde l'interface graphique – liste des utilisateurs connectés, boîte de dialogue privée entre utilisateurs.",
+      en: 'An instant messaging client built in two parts: the first holds the application engine, the second the graphical interface – list of connected users and private chat between users.',
     },
     stack: ['C++', 'Qt Creator', 'Git'],
     links: [

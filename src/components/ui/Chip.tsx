@@ -3,7 +3,7 @@ import { cn } from '@/lib/cn'
 
 /**
  * Étiquette de techno. Volontairement discrète : dans une stack de dix
- * entrées, dix pastilles vertes ne hiérarchisent plus rien — l'accent reste
+ * entrées, dix pastilles vertes ne hiérarchisent plus rien – l'accent reste
  * réservé au socle principal, présenté dans la section Stack.
  */
 export function Chip({ children, className }: { children: ReactNode; className?: string }) {

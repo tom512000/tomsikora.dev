@@ -26,8 +26,8 @@ const NAV_KEYS = {
  * En-tête collant.
  *
  * Le passage desktop / mobile se fait en JavaScript plutôt qu'en CSS : cela
- * évite de monter deux fois les mêmes contrôles — donc deux indicateurs
- * animés partageant un `layoutId` — et garde un seul jeu d'éléments
+ * évite de monter deux fois les mêmes contrôles – donc deux indicateurs
+ * animés partageant un `layoutId` – et garde un seul jeu d'éléments
  * focusables dans le document.
  */
 export function Header() {

@@ -28,8 +28,8 @@ interface ProjectIndexRowProps {
  *
  * Vingt-six projets scolaires en cartes identiques ne se lisent pas : ils se
  * scrollent. En index dense, on balaie les noms et les stacks, et on ouvre
- * ce qui intéresse. C'est un `disclosure` standard — bouton `aria-expanded`
- * pointant vers la région dépliée — donc utilisable au clavier sans code
+ * ce qui intéresse. C'est un `disclosure` standard – bouton `aria-expanded`
+ * pointant vers la région dépliée – donc utilisable au clavier sans code
  * spécifique.
  */
 export function ProjectIndexRow({ project, index, isOpen, onToggle }: ProjectIndexRowProps) {

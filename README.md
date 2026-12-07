@@ -1,6 +1,6 @@
 # tomsikora.dev
 
-Portfolio de **Tom SIKORA**, développeur web full stack — [tomsikora.dev](https://portfolio.tomsikora.dev)
+Portfolio de **Tom SIKORA**, développeur web full stack – [tomsikora.dev](https://portfolio.tomsikora.dev)
 
 Application statique React, bilingue (FR / EN) et bi-thème (clair / sombre).
 
@@ -33,7 +33,7 @@ serveur statique (Nginx, Apache…). Aucun backend n'est nécessaire.
 ## Architecture
 
 ```
-assets-source/     originaux lourds (PNG/JPEG, CV, favicon) — jamais servis
+assets-source/     originaux lourds (PNG/JPEG, CV, favicon) – jamais servis
 public/            racine statique servie : WebP dimensionnés, CV, SEO
 scripts/           pipeline d'assets
 src/

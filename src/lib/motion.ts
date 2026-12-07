@@ -1,7 +1,7 @@
 import type { Transition, Variants } from 'motion/react'
 
 /**
- * Presets d'animation — source unique de vérité.
+ * Presets d'animation – source unique de vérité.
  *
  * Trois règles tenues partout :
  *  1. transform + opacity uniquement (composité GPU, jamais de reflow) ;

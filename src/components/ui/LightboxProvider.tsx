@@ -34,7 +34,7 @@ const NEUTRAL: Transform = { scaleIndex: 0, flipX: false, flipY: false, offsetX:
  *
  * Une seule boîte de dialogue vit dans le document : les images n'ouvrent
  * pas chacune la leur. Le portrait du hero en est délibérément absent, la
- * section Stack aussi — ses logos sont le contenu de liens vers les sites
+ * section Stack aussi – ses logos sont le contenu de liens vers les sites
  * des technologies, les rendre cliquables casserait le lien.
  */
 export function LightboxProvider({ children }: { children: ReactNode }) {
@@ -137,7 +137,7 @@ function Viewer({ image, transform, onTransform, onClose }: ViewerProps) {
     setPanning(false)
   }
 
-  /** Le fond ferme, l'image non — et un glissement ne ferme jamais. */
+  /** Le fond ferme, l'image non – et un glissement ne ferme jamais. */
   const onStageClick = (event: ReactMouseEvent<HTMLDivElement>) => {
     if (hasMoved.current) return
     if (event.target === event.currentTarget) onClose()

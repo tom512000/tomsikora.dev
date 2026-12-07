@@ -18,8 +18,8 @@ const GROUP_KEYS = {
  * Section stack.
  *
  * Le portfolio d'origine alignait soixante-huit logos de même taille :
- * aucune hiérarchie, donc aucune lecture. Ici, le socle principal — les
- * entrées que Tom avait lui-même marquées « Favoris » — occupe le premier
+ * aucune hiérarchie, donc aucune lecture. Ici, le socle principal – les
+ * entrées que Tom avait lui-même marquées « Favoris » – occupe le premier
  * plan, et le reste devient une liste compacte, consultable sans dominer la
  * page. Aucune jauge de niveau : un pourcentage sur une techno ne veut rien
  * dire.
@@ -143,7 +143,7 @@ function SkillChip({ skill }: { skill: Skill }) {
 /**
  * Logo d'une technologie.
  *
- * Les marques monochromes — GitHub, Symfony, Next.js, Three.js, shadcn/ui… —
+ * Les marques monochromes – GitHub, Symfony, Next.js, Three.js, shadcn/ui… –
  * sont dessinées en noir : telles quelles, elles disparaissent sur le fond du
  * thème sombre. Elles sont donc inversées en sombre, ce qui donne exactement
  * la variante claire prévue par ces marques et préserve les évidements, là où

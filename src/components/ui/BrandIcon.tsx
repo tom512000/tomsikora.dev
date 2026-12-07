@@ -5,7 +5,7 @@ import type { SVGProps } from 'react'
  *
  * lucide v1 ne fournit plus d'icônes de marque : plutôt que d'ajouter une
  * seconde bibliothèque d'icônes pour deux glyphes, les deux tracés officiels
- * sont posés ici. Ils sont décoratifs — le nom accessible est toujours porté
+ * sont posés ici. Ils sont décoratifs – le nom accessible est toujours porté
  * par le lien qui les contient.
  */
 // `path` fait partie des attributs SVG de React : on l'exclut pour que le

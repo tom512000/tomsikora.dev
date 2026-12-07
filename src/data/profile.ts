@@ -15,8 +15,8 @@ export const profile = {
   } satisfies LocalizedText,
   /** Sous-titre du hero : le positionnement, en une phrase. */
   positioning: {
-    fr: "Je conçois des interfaces web soignées et les API qui les alimentent — du design et des performances côté front jusqu'aux bases de données côté serveur.",
-    en: 'I build carefully crafted web interfaces and the APIs behind them — from front-end design and performance to server-side databases.',
+    fr: "Je conçois des interfaces web soignées et les API qui les alimentent – du design et des performances côté front jusqu'aux bases de données côté serveur.",
+    en: 'I build carefully crafted web interfaces and the APIs behind them – from front-end design and performance to server-side databases.',
   } satisfies LocalizedText,
   about: [
     {

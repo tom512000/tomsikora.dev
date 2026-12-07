@@ -14,7 +14,7 @@ import { Reveal, RevealGroup, RevealItem } from '@/components/ui/Reveal'
  * Le portfolio d'origine empilait expériences et diplômes dans un même bloc,
  * au même poids visuel. Les deux sont ici séparés et hiérarchisés : les
  * expériences professionnelles prennent une chronologie développée, la
- * formation reste une liste compacte — ce qu'un lead tech survole plutôt
+ * formation reste une liste compacte – ce qu'un lead tech survole plutôt
  * qu'il n'étudie.
  */
 export function Path() {
@@ -79,7 +79,7 @@ function ExperienceEntry({ experience, isLast }: { experience: Experience; isLas
     <div
       className={cn('relative pl-9 [--node-axis:0.6875rem]', isLast ? 'pb-0' : 'pb-9')}
     >
-      {/* La ligne relie le centre de CETTE pastille à celui de la suivante —
+      {/* La ligne relie le centre de CETTE pastille à celui de la suivante –
           d'où le débord bas de `--node-axis`, qui est exactement la distance
           entre le haut de l'entrée suivante et sa propre pastille. Un simple
           `border-l` couvrirait toute la boîte : il dépasserait en haut de la
@@ -93,7 +93,7 @@ function ExperienceEntry({ experience, isLast }: { experience: Experience; isLas
 
       {/* Le demi-pixel n'est pas un ajustement à vue : la ligne d'1 px occupe
           [0, 1], son centre optique est donc à 0,5. La pastille s'aligne
-          dessus, ce qui laisse la ligne sur la grille de pixels — nette,
+          dessus, ce qui laisse la ligne sur la grille de pixels – nette,
           comme tous les autres filets du design. */}
       <span
         aria-hidden="true"

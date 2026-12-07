@@ -7,7 +7,7 @@ export interface SegmentOption<T extends string> {
   value: T
   /** Texte visible. Omis pour un segment purement iconique. */
   label?: string
-  /** Nom accessible complet — toujours une action explicite. */
+  /** Nom accessible complet – toujours une action explicite. */
   srLabel: string
   icon?: LucideIcon
 }
@@ -24,7 +24,7 @@ interface SegmentedControlProps<T extends string> {
 }
 
 /**
- * Contrôle segmenté — la forme partagée par les réglages de thème et de
+ * Contrôle segmenté – la forme partagée par les réglages de thème et de
  * langue. Les deux préférences se ressemblent parce qu'elles sont de même
  * nature : un état courant visible, et une alternative à un clic.
  *

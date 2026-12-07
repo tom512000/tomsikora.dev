@@ -5,12 +5,12 @@ import type { Dictionary } from './dictionaries'
  *
  * `satisfies Dictionary` fait le travail : une clé manquante ou mal nommée
  * casse la compilation. La traduction vise un anglais naturel et
- * professionnel, à sens strictement équivalent — jamais du mot à mot, et
+ * professionnel, à sens strictement équivalent – jamais du mot à mot, et
  * jamais d'information supplémentaire.
  */
 export const en = {
   meta: {
-    title: 'Tom SIKORA — Full stack web developer',
+    title: 'Tom SIKORA – Full stack web developer',
     description:
       'Portfolio of Tom SIKORA, full stack web developer. React interfaces, Symfony APIs, and 34 projects built during an apprenticeship, internships and on my own time.',
   },

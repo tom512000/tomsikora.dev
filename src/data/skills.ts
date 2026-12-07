@@ -6,7 +6,7 @@ import type { Skill, SkillGroup } from '@/lib/types'
  *
  * `core: true` reprend exactement les entrées marquées « Favoris » (bordure
  * verte) dans l'ancien portfolio. Ce marquage vient de Tom, pas d'une
- * appréciation extérieure : il sert désormais à hiérarchiser l'affichage —
+ * appréciation extérieure : il sert désormais à hiérarchiser l'affichage –
  * un core stack mis en avant, le reste en appui.
  */
 const languages: readonly Skill[] = [

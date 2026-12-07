@@ -10,7 +10,7 @@ import { useI18n } from '@/i18n/useI18n'
  *
  * Chaque lien porte un nom accessible complet (« Dépôt front de BUTDLE »)
  * plutôt qu'un « GitHub » répété trente fois dans la liste des liens d'une
- * page — c'est la différence entre une liste de liens utilisable au lecteur
+ * page – c'est la différence entre une liste de liens utilisable au lecteur
  * d'écran et une liste inexploitable.
  */
 export function ProjectLinks({

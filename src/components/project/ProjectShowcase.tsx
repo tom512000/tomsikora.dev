@@ -12,7 +12,7 @@ import { ProjectLinks } from '@/components/ui/ProjectLinks'
  * Showcase pleine largeur, réservé aux projets qui ont de la matière.
  *
  * Le sens de lecture alterne d'un projet à l'autre pour casser la
- * répétition, mais l'ordre du DOM reste constant — le texte précède toujours
+ * répétition, mais l'ordre du DOM reste constant – le texte précède toujours
  * l'image, donc au clavier comme au lecteur d'écran on lit le projet avant
  * de rencontrer sa capture.
  */

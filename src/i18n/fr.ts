@@ -1,5 +1,5 @@
 /**
- * Dictionnaire français — source de vérité.
+ * Dictionnaire français – source de vérité.
  *
  * Sa forme définit le type `Dictionary` : toute autre langue doit le
  * satisfaire intégralement, donc une clé oubliée est une erreur TypeScript,
@@ -11,7 +11,7 @@
  */
 export const fr = {
   meta: {
-    title: 'Tom SIKORA — Développeur web full stack',
+    title: 'Tom SIKORA – Développeur web full stack',
     description:
       "Portfolio de Tom SIKORA, développeur web full stack. Interfaces React, API Symfony, et 34 projets menés en alternance, en stage et en autonomie.",
   },

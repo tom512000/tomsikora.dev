@@ -7,7 +7,7 @@ import { useI18n } from '@/i18n/useI18n'
  *
  * La pastille n'est pas le seul porteur d'information : le libellé complet
  * est toujours lisible, et la couleur ne fait que le doubler. Elle ne
- * clignote pas — une animation permanente en haut de page fatigue plus
+ * clignote pas – une animation permanente en haut de page fatigue plus
  * qu'elle n'informe.
  */
 export function AvailabilityBadge({ className }: { className?: string }) {
@@ -31,7 +31,7 @@ export function AvailabilityBadge({ className }: { className?: string }) {
       <span className="label-mono text-ink-3 hidden sm:inline">{t('hero.availableLabel')}</span>
       <span aria-hidden="true" className="bg-line hidden h-3.5 w-px sm:inline-block" />
       <span className="text-ink text-sm font-medium">{L(headline)}</span>
-      <span className="sr-only">— {L(detail)}</span>
+      <span className="sr-only">– {L(detail)}</span>
     </div>
   )
 }

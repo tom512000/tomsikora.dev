@@ -63,7 +63,7 @@
     border-color: var(--line);
     /* `transition-colors` de Tailwind anime aussi `outline-color`. Sans cette
        valeur par défaut, l'anneau de focus partirait de `currentColor` et se
-       colorerait en 150 ms — un indicateur de focus doit être immédiat. En le
+       colorerait en 150 ms – un indicateur de focus doit être immédiat. En le
        posant en amont, seul `outline-style` change, ce qui est instantané. */
     outline-color: var(--focus);
   }
@@ -173,7 +173,7 @@
     letter-spacing: -0.003em;
   }
 
-  /* Étiquette technique monospace — la brique typographique signature. */
+  /* Étiquette technique monospace – la brique typographique signature. */
   .label-mono {
     font-family: var(--font-mono);
     font-size: 0.6875rem;
@@ -191,7 +191,7 @@
     background-position: -1px -1px;
   }
 
-  /* Filet horizontal qui s'estompe sur les bords — sépare les sections. */
+  /* Filet horizontal qui s'estompe sur les bords – sépare les sections. */
   .rule-fade {
     height: 1px;
     background: linear-gradient(90deg, transparent, var(--line) 10%, var(--line) 90%, transparent);

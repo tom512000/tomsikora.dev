@@ -13,7 +13,7 @@ import { RevealGroup, RevealItem } from '@/components/ui/Reveal'
  *
  * Liste éditoriale plutôt que grille de vignettes : cinq entrées larges se
  * lisent, dix petites cartes se survolent. Le bloc de résultats n'apparaît
- * que lorsque les classements existent réellement — l'édition 2024 des 24h
+ * que lorsque les classements existent réellement – l'édition 2024 des 24h
  * Info n'en a pas, elle n'en affiche donc pas.
  */
 export function Events() {
@@ -81,7 +81,7 @@ function EventCard({ event }: { event: ItEvent }) {
               <ArrowUpRight aria-hidden="true" className="size-4" strokeWidth={1.75} />
               <span className="sr-only">
                 {' '}
-                — {t('events.visitSite')} ({t('a11y.newTab')})
+                – {t('events.visitSite')} ({t('a11y.newTab')})
               </span>
             </a>
           </h3>

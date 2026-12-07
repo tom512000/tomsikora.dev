@@ -2,7 +2,7 @@ import { motion, useReducedMotion, useScroll, useSpring } from 'motion/react'
 import { useI18n } from '@/i18n/useI18n'
 
 /**
- * Progression de lecture — repris du portfolio d'origine, mais animé par
+ * Progression de lecture – repris du portfolio d'origine, mais animé par
  * `scaleX` sur une MotionValue : aucune mise en page recalculée pendant le
  * défilement, là où l'ancienne version écrivait `style.width` à chaque
  * événement de scroll.

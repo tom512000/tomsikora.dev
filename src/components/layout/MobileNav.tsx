@@ -29,7 +29,7 @@ interface MobileNavProps {
  *
  * Ce n'est pas la navigation desktop empilée : les cibles font 56 px de
  * haut, l'index de section est visible, et les réglages de langue et de
- * thème y sont présentés avec leurs libellés complets — c'est là qu'ils sont
+ * thème y sont présentés avec leurs libellés complets – c'est là qu'ils sont
  * le plus explicables, plutôt que serrés dans une barre de 320 px.
  *
  * Le panneau se comporte comme une boîte de dialogue : focus déplacé à

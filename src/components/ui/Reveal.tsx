@@ -9,7 +9,7 @@ import { fadeUp, revealViewport, staggerContainer } from '@/lib/motion'
  * La table est figée au niveau du module : les composants `motion` ne sont
  * jamais créés pendant le rendu, donc leur identité ne change pas et l'état
  * des enfants n'est pas réinitialisé. Le transtypage unique vers
- * `motion.div` évite une union de types de composants en JSX — toutes les
+ * `motion.div` évite une union de types de composants en JSX – toutes les
  * variantes de `motion` partagent la même signature de props.
  */
 const TAGS = {

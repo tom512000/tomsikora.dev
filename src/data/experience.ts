@@ -6,18 +6,18 @@ import type { Education, Experience } from '@/lib/types'
  * professionnelles passent au premier plan, la formation reste en appui.
  *
  * `relatedProjects` référence les projets dont la description indique
- * explicitement ce cadre de réalisation — aucune association déduite.
+ * explicitement ce cadre de réalisation – aucune association déduite.
  */
 export const experiences: readonly Experience[] = [
   {
     id: 'dalven-alternance',
     role: {
-      fr: 'Alternance — développement full stack',
-      en: 'Apprenticeship — full stack development',
+      fr: 'Alternance – développement full stack',
+      en: 'Apprenticeship – full stack development',
     },
     organisation: 'Dalven SOFT',
     location: 'Châlons-en-Champagne',
-    period: { fr: 'juil. 2025 — sept. 2027', en: 'Jul 2025 — Sep 2027' },
+    period: { fr: 'juil. 2025 – sept. 2027', en: 'Jul 2025 – Sep 2027' },
     start: '2025-07',
     ongoing: true,
     relatedProjects: ['andi'],
@@ -25,14 +25,14 @@ export const experiences: readonly Experience[] = [
   {
     id: 'dalven-stage',
     role: {
-      fr: 'Stage — développement full stack',
-      en: 'Internship — full stack development',
+      fr: 'Stage – développement full stack',
+      en: 'Internship – full stack development',
     },
     organisation: 'Dalven SOFT',
     location: 'Châlons-en-Champagne',
     period: {
-      fr: 'jan. — mai 2025, puis juin — juil. 2025',
-      en: 'Jan — May 2025, then Jun — Jul 2025',
+      fr: 'jan. – mai 2025, puis juin – juil. 2025',
+      en: 'Jan – May 2025, then Jun – Jul 2025',
     },
     start: '2025-01',
     summary: {
@@ -44,13 +44,13 @@ export const experiences: readonly Experience[] = [
   {
     id: 'crestic-stage',
     role: {
-      fr: 'Stage — développement full stack',
-      en: 'Internship — full stack development',
+      fr: 'Stage – développement full stack',
+      en: 'Internship – full stack development',
     },
     organisation: 'CReSTIC',
     organisationHref: 'https://crestic.univ-reims.fr/fr/accueil',
     location: 'Reims',
-    period: { fr: 'avr. — juin 2024', en: 'Apr — Jun 2024' },
+    period: { fr: 'avr. – juin 2024', en: 'Apr – Jun 2024' },
     start: '2024-04',
     summary: {
       fr: 'Stage de 2ᵉ année de BUT Informatique.',
@@ -70,7 +70,7 @@ export const education: readonly Education[] = [
     institution: 'ESGI',
     institutionHref: 'https://www.esgi.fr/campus-reims.html',
     location: 'Reims',
-    period: '2025 — 2027',
+    period: '2025 – 2027',
     ongoing: true,
   },
   {
@@ -86,7 +86,7 @@ export const education: readonly Education[] = [
     institution: 'IUT Reims-Châlons-Charleville',
     institutionHref: 'https://www.univ-reims.fr/iut-rcc/',
     location: 'Reims',
-    period: '2022 — 2025',
+    period: '2022 – 2025',
   },
   {
     id: 'bac-sti2d',
@@ -101,6 +101,6 @@ export const education: readonly Education[] = [
     institution: 'Lycée Franklin Roosevelt',
     institutionHref: 'https://lycee-roosevelt-reims.fr/',
     location: 'Reims',
-    period: '2020 — 2021',
+    period: '2020 – 2021',
   },
 ]

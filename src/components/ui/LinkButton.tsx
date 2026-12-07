@@ -6,7 +6,7 @@ type Size = 'sm' | 'md'
 
 /**
  * Bouton-lien : sur ce portfolio, chaque action mène quelque part (une
- * section, un PDF, un dépôt), donc l'élément est toujours un `<a>` — jamais
+ * section, un PDF, un dépôt), donc l'élément est toujours un `<a>` – jamais
  * un `<button>` déguisé, qui perdrait l'ouverture en nouvel onglet et le
  * menu contextuel.
  *

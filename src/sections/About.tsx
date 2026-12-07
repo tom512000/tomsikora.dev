@@ -7,7 +7,7 @@ import { Reveal, RevealGroup, RevealItem } from '@/components/ui/Reveal'
  * Bloc « à propos », rattaché à la section Profil plutôt qu'isolé : c'est la
  * suite naturelle du hero, pas une étape de plus dans la navigation.
  *
- * Composition éditoriale asymétrique — le titre tient une colonne étroite à
+ * Composition éditoriale asymétrique – le titre tient une colonne étroite à
  * gauche, le texte occupe une colonne de lecture confortable à droite.
  */
 export function About() {

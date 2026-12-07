@@ -31,8 +31,8 @@ export function isLocale(value: unknown): value is Locale {
 
 /**
  * Résout une clé pointée puis remplace les segments `{nom}`.
- * En cas de clé absente — impossible via TypeScript, possible via une
- * donnée dynamique — la clé elle-même est renvoyée, ce qui rend le
+ * En cas de clé absente – impossible via TypeScript, possible via une
+ * donnée dynamique – la clé elle-même est renvoyée, ce qui rend le
  * problème visible plutôt que silencieux.
  */
 export function translate(

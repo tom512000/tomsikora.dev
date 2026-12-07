@@ -25,7 +25,7 @@ const SOCIAL_ICONS = { github: GithubIcon, linkedin: LinkedinIcon, email: Mail, 
  *
  * Composition asymétrique : à gauche le bloc typographique qui porte
  * l'identité et le positionnement, à droite une fiche technique qui porte
- * les faits vérifiables — poste actuel, formation, socle technique — et le
+ * les faits vérifiables – poste actuel, formation, socle technique – et le
  * portrait. Sur mobile, tout se replie dans l'ordre de lecture.
  *
  * Rien d'essentiel n'est porté par l'animation : le contenu est rendu, la
