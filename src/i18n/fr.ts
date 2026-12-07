@@ -13,7 +13,7 @@ export const fr = {
   meta: {
     title: 'Tom SIKORA – Développeur web full stack',
     description:
-      "Portfolio de Tom SIKORA, développeur web full stack. Interfaces React, API Symfony, et 34 projets menés en alternance, en stage et en autonomie.",
+      "Portfolio de Tom SIKORA, développeur web full stack. Interfaces React, API Symfony, et des projets menés en alternance, en stage et en autonomie.",
   },
 
   a11y: {

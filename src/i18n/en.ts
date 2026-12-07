@@ -12,7 +12,7 @@ export const en = {
   meta: {
     title: 'Tom SIKORA – Full stack web developer',
     description:
-      'Portfolio of Tom SIKORA, full stack web developer. React interfaces, Symfony APIs, and 34 projects built during an apprenticeship, internships and on my own time.',
+      'Portfolio of Tom SIKORA, full stack web developer. React interfaces, Symfony APIs, and projects built during an apprenticeship, internships and on my own time.',
   },
 
   a11y: {
