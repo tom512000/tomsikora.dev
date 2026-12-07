@@ -51,6 +51,11 @@ export interface Project {
   image?: string
   /** Remonté en showcase pleine largeur plutôt que dans l'index. */
   featured?: boolean
+  /**
+   * Retiré du site : absent des listes, des compteurs et des projets liés
+   * au parcours. La fiche reste dans les données pour pouvoir revenir.
+   */
+  hidden?: boolean
 }
 
 export type SkillGroupId = 'languages' | 'frameworks' | 'databases' | 'tools' | 'other'

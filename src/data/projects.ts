@@ -1,18 +1,21 @@
 import type { Locale, Project, ProjectCategory } from '@/lib/types'
 
 /**
- * Les 34 projets du portfolio d'origine, tels quels : aucun projet, aucune
- * techno, aucun lien et aucune fonctionnalité n'a été inventé. Les
- * descriptions ont été resserrées et corrigées, jamais enrichies.
+ * Tous les projets, masqués compris : aucun projet, aucune techno, aucun
+ * lien et aucune fonctionnalité n'a été inventé. Les descriptions ont été
+ * resserrées et corrigées, jamais enrichies.
  *
  * `featured` remonte un projet en showcase pleine largeur ; les autres
  * alimentent l'index dense. Le critère est la substance du projet et la
  * présence d'une capture réelle.
  *
+ * `hidden` retire un projet du site sans perdre sa fiche : il disparaît des
+ * listes, des compteurs et des projets liés au parcours.
+ *
  * `image` désigne le nom de base dans /img/projects – les variantes -640 et
  * -1280 en WebP sont générées à la construction des assets.
  */
-export const projects: readonly Project[] = [
+const allProjects: readonly Project[] = [
   /* ── Professionnels ─────────────────────────────────────────────────── */
   {
     id: 'andi',
@@ -41,7 +44,7 @@ export const projects: readonly Project[] = [
       'Docker',
       'Git',
     ],
-    links: [],
+    links: [{ kind: 'live', href: 'https://andisoft.fr/' }],
   },
   {
     id: 'leaks',
@@ -142,6 +145,37 @@ export const projects: readonly Project[] = [
     ],
   },
   {
+    id: 'babyfoot',
+    name: 'Babyfoot',
+    category: 'personal',
+    featured: true,
+    image: 'babyfoot',
+    description: {
+      fr: "Application de classement pour un babyfoot partagé : les matchs se saisissent en 1v1 ou en 2v2, chaque mode a son classement, et les points font monter les joueurs de la balle de bronze à la balle de diamant. Tournois en élimination directe ou double, en championnat ou en poules suivies d'une phase finale, avec un tableau mis à jour à chaque manche. La consultation est libre, la saisie protégée par un code d'accès partagé, l'administration réservée à des comptes.",
+      en: 'A leaderboard app for a shared foosball table: matches are logged in 1v1 or 2v2, each mode has its own ranking, and points move players up from bronze ball to diamond ball. Tournaments run as single or double elimination, round robin, or groups followed by a knockout stage, with a bracket updated after every game. Browsing is open, match entry is protected by a shared access code, and administration is restricted to accounts.',
+    },
+    stack: [
+      'React',
+      'TypeScript',
+      'Redux',
+      'Ant Design',
+      'Tailwind CSS',
+      'Vite',
+      'PHP',
+      'Symfony',
+      'API Platform',
+      'PostgreSQL',
+      'Docker',
+      'Caddy',
+      'Git',
+    ],
+    links: [
+      { kind: 'live', href: 'https://babyfoot.tomsikora.dev/' },
+      { kind: 'repository', href: 'https://github.com/tom512000/babyfoot-frontend', label: 'front' },
+      { kind: 'repository', href: 'https://github.com/tom512000/babyfoot-api', label: 'back' },
+    ],
+  },
+  {
     id: 'threejs-solar-system',
     name: 'threejs-solar-system',
     category: 'personal',
@@ -208,11 +242,27 @@ export const projects: readonly Project[] = [
     category: 'personal',
     image: 'champagne',
     description: {
-      fr: "Application web de gestion d'une collection de capsules de champagne, avec des opérations CRUD sur chaque capsule et un système de connexion sécurisant les modifications de la base de données.",
-      en: 'A web application to manage a collection of champagne capsules, with CRUD operations on each capsule and a login system securing changes to the database.',
+      fr: "Application de gestion d'une collection de capsules de champagne. Chaque capsule est décrite par son producteur, son lieu, ses couleurs, ses inscriptions et ses décorations, et peut être possédée en plusieurs exemplaires, chacun avec son état et son prix estimé. Recherche et filtres combinables, photos, vitrine des favoris et statistiques de la collection ; la consultation est libre en mode invité, l'édition réservée aux administrateurs.",
+      en: 'An app to manage a collection of champagne capsules. Each capsule is described by its producer, place, colours, inscriptions and decorations, and can be owned several times over, each copy with its condition and estimated price. Combinable search and filters, photos, a showcase of favourites and collection statistics; browsing is open in guest mode, editing is restricted to administrators.',
     },
-    stack: ['HTML', 'CSS', 'PHP', 'Symfony', 'Composer', 'MySQL', 'Git'],
-    links: [{ kind: 'repository', href: 'https://github.com/tom512000/champagnes' }],
+    stack: [
+      'React',
+      'TypeScript',
+      'Redux',
+      'Radix UI',
+      'Tailwind CSS',
+      'Vite',
+      'PHP',
+      'Symfony',
+      'API Platform',
+      'PostgreSQL',
+      'Docker',
+      'Git',
+    ],
+    links: [
+      { kind: 'repository', href: 'https://github.com/tom512000/champagnes-frontend', label: 'front' },
+      { kind: 'repository', href: 'https://github.com/tom512000/champagnes-backend', label: 'back' },
+    ],
   },
   {
     id: 'portfolio',
@@ -254,7 +304,10 @@ export const projects: readonly Project[] = [
       'Nginx',
       'Git',
     ],
-    links: [{ kind: 'repository', href: 'https://github.com/tom512000/alice-frontend', label: 'front' }],
+    links: [
+      { kind: 'repository', href: 'https://github.com/tom512000/alice-frontend', label: 'front' },
+      { kind: 'repository', href: 'https://github.com/tom512000/alice-backend', label: 'back' },
+    ],
   },
   {
     id: 'tp-docker-avance',
@@ -714,6 +767,9 @@ export const projects: readonly Project[] = [
     links: [{ kind: 'repository', href: 'https://github.com/tom512000/MS202' }],
   },
 ]
+
+/** Projets affichés sur le site : tous, sauf ceux marqués `hidden`. */
+export const projects: readonly Project[] = allProjects.filter((project) => project.hidden !== true)
 
 /** Ordre d'affichage des catégories, filtre « tous » compris. */
 export const PROJECT_CATEGORIES: readonly ProjectCategory[] = [
